@@ -1,0 +1,77 @@
+:root {
+  color-scheme: dark;
+  font-family: Georgia, "Times New Roman", serif;
+  background: #111110;
+  color: #eeeae2;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  min-height: 100svh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  padding: 2rem;
+  background:
+    radial-gradient(ellipse at 50% 44%, rgb(255 255 255 / 3%), transparent 58%),
+    #111110;
+}
+
+main {
+  width: min(100%, 42rem);
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(3rem, 10vw, 6.5rem);
+  font-weight: 400;
+  letter-spacing: -0.065em;
+  line-height: 0.98;
+}
+
+.rule {
+  width: 3.25rem;
+  height: 1px;
+  margin: 2.2rem auto 1.75rem;
+  border: 0;
+  background: #8d7a5e;
+}
+
+a {
+  color: #d3c4aa;
+  font-size: clamp(0.9rem, 2.6vw, 1.05rem);
+  letter-spacing: 0.025em;
+  text-decoration-color: rgb(211 196 170 / 40%);
+  text-underline-offset: 0.35em;
+  transition: color 160ms ease, text-decoration-color 160ms ease;
+}
+
+a:hover,
+a:focus-visible {
+  color: #fffaf0;
+  text-decoration-color: currentColor;
+}
+
+a:focus-visible {
+  outline: 1px solid #d3c4aa;
+  outline-offset: 0.45rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
